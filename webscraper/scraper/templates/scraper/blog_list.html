@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ProPakistani Blogs</title>
+</head>
+<body>
+    <h1>ProPakistani Education Blogs</h1>
+    <ul>
+        {% for blog in blogs %}
+            <li><a href="{{ blog.link }}" target="_blank">{{ blog.title }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
